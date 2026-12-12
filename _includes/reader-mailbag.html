@@ -1,0 +1,36 @@
+{% if site.reader_mailbag.enabled == true and site.reader_mailbag.formspree_id %}
+{% assign mailbag_form_id = site.reader_mailbag.formspree_id | strip %}
+{% if mailbag_form_id != "" %}
+<details class="reader-mailbag">
+  <summary>Reader mailbag</summary>
+  <p>Suggest a topic, share a paper, point out a correction, or send Adrian a private note.</p>
+  <form id="reader-mailbag-form" action="https://formspree.io/f/{{ mailbag_form_id | url_encode }}" method="post" aria-describedby="mailbag-privacy">
+    <input type="hidden" name="article_url" value="{{ page.url | absolute_url | escape }}">
+    <input type="text" name="_gotcha" hidden tabindex="-1" autocomplete="off">
+    <div class="reader-mailbag-fields">
+      <label for="mailbag-kind">What are you sending?</label>
+      <select id="mailbag-kind" name="kind" required>
+        <option value="">Choose a category</option>
+        <option value="topic">Topic suggestion</option>
+        <option value="literature">Paper or other source</option>
+        <option value="correction">Correction or response</option>
+        <option value="note">Private note</option>
+      </select>
+
+      <label for="mailbag-message">Your note</label>
+      <textarea id="mailbag-message" name="message" rows="5" maxlength="2400" required aria-describedby="mailbag-message-help"></textarea>
+      <p class="reader-mailbag-help" id="mailbag-message-help">What caught your attention, and why? Up to 2,400 characters.</p>
+
+      <label for="mailbag-link">Paper or source URL <span>(optional)</span></label>
+      <input id="mailbag-link" name="literature_url" type="url" maxlength="1000" pattern="https?://.+" placeholder="https://" inputmode="url" aria-describedby="mailbag-link-help">
+      <p class="reader-mailbag-help" id="mailbag-link-help">Use a public HTTP or HTTPS link, such as a DOI or publisher page.</p>
+
+      <label for="mailbag-email">Email for a reply <span>(optional)</span></label>
+      <input id="mailbag-email" name="reply_email" type="email" maxlength="254" autocomplete="email">
+    </div>
+    <p id="mailbag-privacy" class="reader-mailbag-help">Formspree handles delivery. Adrian and his AI assistant may review your note privately. Please leave out sensitive information.</p>
+    <button type="submit">Send to the mailbag</button>
+  </form>
+</details>
+{% endif %}
+{% endif %}

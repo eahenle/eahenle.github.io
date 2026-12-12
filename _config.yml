@@ -32,6 +32,10 @@ newsletter:
   description: No content sludge. Only things worth thinking through.
   hidden_fields: {}
 
+reader_mailbag:
+  enabled: false
+  formspree_id:
+
 analytics:
   enabled: false
   provider:
