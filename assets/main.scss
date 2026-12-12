@@ -14,3 +14,50 @@ $content-width: 75%;
 .newsletter-fields input { flex: 1; min-width: 10rem; padding: .5rem; }
 .newsletter-fields button { padding: .5rem .9rem; }
 .post-tags { font-size: .9rem; }
+
+.reader-mailbag {
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  color: #333;
+  background: #f7f8fa;
+  border: 1px solid #d8dde4;
+  border-radius: 6px;
+
+  summary { color: #1c3857; font-size: 1.15rem; font-weight: 600; cursor: pointer; }
+  &[open] summary { margin-bottom: .6rem; }
+  form { max-width: 36rem; margin-top: 1rem; }
+  .reader-mailbag-fields {
+    display: grid;
+    gap: .35rem;
+
+    label { margin-top: .55rem; font-weight: 600; }
+    label:first-child { margin-top: 0; }
+    label span { font-weight: 400; }
+    input:not([hidden]), select, textarea {
+      box-sizing: border-box;
+      width: 100%;
+      min-width: 0;
+      padding: .55rem .65rem;
+      color: inherit;
+      background: #fff;
+      border: 1px solid #6c7684;
+      border-radius: 4px;
+      font: inherit;
+    }
+    textarea { resize: vertical; }
+  }
+
+  .reader-mailbag-help { color: #4b5563; font-size: .9rem; }
+  .reader-mailbag-fields .reader-mailbag-help { margin: 0; }
+  #mailbag-privacy { margin-top: .85rem; }
+  button {
+    padding: .55rem .9rem;
+    color: #fff;
+    background: #1c3857;
+    border: 1px solid #1c3857;
+    border-radius: 4px;
+    font: inherit;
+    cursor: pointer;
+  }
+  :focus-visible { outline: 2px solid #005fcc; outline-offset: 2px; }
+}
