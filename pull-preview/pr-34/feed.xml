@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://eahenle.github.io/pull-preview/pr-34/feed.xml" rel="self" type="application/atom+xml" /><link href="https://eahenle.github.io/pull-preview/pr-34/" rel="alternate" type="text/html" /><updated>2026-12-31T23:56:59+00:00</updated><id>https://eahenle.github.io/pull-preview/pr-34/feed.xml</id><title type="html">E. Adrian Henle</title><subtitle>Machine Learning Engineering for Agentic AI Platforms and Internet Intelligence</subtitle><entry><title type="html">How to Make a Cortado Without Chocolate</title><link href="https://eahenle.github.io/pull-preview/pr-34/2026/12/31/how-to-make-a-cortado-without-chocolate.html" rel="alternate" type="text/html" title="How to Make a Cortado Without Chocolate" /><published>2026-12-31T17:00:00+00:00</published><updated>2026-12-31T17:00:00+00:00</updated><id>https://eahenle.github.io/pull-preview/pr-34/2026/12/31/how-to-make-a-cortado-without-chocolate</id><content type="html" xml:base="https://eahenle.github.io/pull-preview/pr-34/2026/12/31/how-to-make-a-cortado-without-chocolate.html"><![CDATA[<p>I recently came up with a recipe for a chocolate cortado for my wife, Samantha.
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://eahenle.github.io/pull-preview/pr-34/feed.xml" rel="self" type="application/atom+xml" /><link href="https://eahenle.github.io/pull-preview/pr-34/" rel="alternate" type="text/html" /><updated>2027-01-01T05:33:38+00:00</updated><id>https://eahenle.github.io/pull-preview/pr-34/feed.xml</id><title type="html">E. Adrian Henle</title><subtitle>Machine Learning Engineering for Agentic AI Platforms and Internet Intelligence</subtitle><entry><title type="html">How to Make a Cortado Without Chocolate</title><link href="https://eahenle.github.io/pull-preview/pr-34/2026/12/31/how-to-make-a-cortado-without-chocolate.html" rel="alternate" type="text/html" title="How to Make a Cortado Without Chocolate" /><published>2026-12-31T17:00:00+00:00</published><updated>2026-12-31T17:00:00+00:00</updated><id>https://eahenle.github.io/pull-preview/pr-34/2026/12/31/how-to-make-a-cortado-without-chocolate</id><content type="html" xml:base="https://eahenle.github.io/pull-preview/pr-34/2026/12/31/how-to-make-a-cortado-without-chocolate.html"><![CDATA[<p>I recently came up with a recipe for a chocolate cortado for my wife, Samantha.
 This has substantially improved the quality of my own coffee, which is interesting because I don’t put chocolate in mine.</p>
 
 <p>My Breville doesn’t have a particularly powerful steam wand, but it’s more than adequate to overcook a cortado’s worth of milk.
@@ -26,7 +26,14 @@ For all I knew, I’d been drinking coffee made this way for years.</p>
 <p>I wanted the machine’s copy of the recipe.</p>
 
 <p>One of the better places to look for other people’s recipes is the patent literature.
-In grad school I took (and later taught) a class on industrial process development in which we reverse engineered a series of reactions from a patent and synthesized one of the drugs used in highly active antiretroviral therapy (HAART).</p>
+In grad school I took (and later taught) a class on industrial process development in which we reverse engineered a series of reactions from a patent and synthesized <a href="https://en.wikipedia.org/wiki/Indinavir">indinavir</a>, one of the drugs used in highly active antiretroviral therapy (HAART).</p>
+
+<figure style="max-width: 540px; margin: 1.5em auto; text-align: center;">
+  <a href="/pull-preview/pr-34/assets/img/indinavir.svg">
+    <img src="/pull-preview/pr-34/assets/img/indinavir.svg" width="1000" height="540" style="width: 100%; height: auto;" alt="Skeletal structure of indinavir with wedge and dash bonds showing its five stereocenters" />
+  </a>
+  <figcaption>Indinavir (C<sub>36</sub>H<sub>47</sub>N<sub>5</sub>O<sub>4</sub>)</figcaption>
+</figure>
 
 <p>It’s astonishing how much detail people will give you about how they make things.</p>
 
