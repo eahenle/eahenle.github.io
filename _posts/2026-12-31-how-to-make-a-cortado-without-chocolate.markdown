@@ -34,7 +34,14 @@ The recipe for a cappuccino on one of those machines is approximately “Push th
 I wanted the machine’s copy of the recipe.
 
 One of the better places to look for other people’s recipes is the patent literature.
-In grad school I took (and later taught) a class on industrial process development in which we reverse engineered a series of reactions from a patent and synthesized one of the drugs used in highly active antiretroviral therapy (HAART).
+In grad school I took (and later taught) a class on industrial process development in which we reverse engineered a series of reactions from a patent and synthesized [indinavir](https://en.wikipedia.org/wiki/Indinavir), one of the drugs used in highly active antiretroviral therapy (HAART).
+
+<figure style="max-width: 540px; margin: 1.5em auto; text-align: center;">
+  <a href="{{ '/assets/img/indinavir.svg' | relative_url }}">
+    <img src="{{ '/assets/img/indinavir.svg' | relative_url }}" width="1000" height="540" style="width: 100%; height: auto;" alt="Skeletal structure of indinavir with wedge and dash bonds showing its five stereocenters">
+  </a>
+  <figcaption>Indinavir (C<sub>36</sub>H<sub>47</sub>N<sub>5</sub>O<sub>4</sub>)</figcaption>
+</figure>
 
 It’s astonishing how much detail people will give you about how they make things.
 
